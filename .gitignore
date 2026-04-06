@@ -1,0 +1,16 @@
+# frontend
+frontend/node_modules/
+frontend/dist/
+
+# backend
+backend/__pycache__/
+backend/*.pyc
+.venv/
+
+# environment
+.env
+
+# system
+.vscode/
+.DS_Store
+Thumbs.db

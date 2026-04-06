@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #0b0f14;
+  color: #e5e7eb;
+}
+
+/* CARD STYLE */
+.neo-card {
+  background: #111827;
+  border-radius: 16px;
+  padding: 16px;
+  border: 1px solid rgba(255,255,255,0.05);
+  box-shadow: 0 0 20px rgba(34,197,94,0.05);
+  transition: all 0.3s ease;
+}
+
+.neo-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 30px rgba(34,197,94,0.2);
+}
+
+/* TEXT */
+.title {
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+.value {
+  font-size: 26px;
+  font-weight: bold;
+  color: #22c55e;
+}
+
+/* GRID */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
